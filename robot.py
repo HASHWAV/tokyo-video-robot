@@ -8,8 +8,8 @@ Only needs the GEMINI_API_KEY secret. Uses the free tier (8 h of YouTube/day).
 import json, os, sys, time, datetime, urllib.request, urllib.error
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-NIGHT_BUDGET_MIN = float(os.environ.get("NIGHT_BUDGET_MIN", "220"))  # video minutes incl. both passes
-MAX_VIDEOS = int(os.environ.get("MAX_VIDEOS", "12"))
+NIGHT_BUDGET_MIN = float(os.environ.get("NIGHT_BUDGET_MIN", "460"))  # video minutes incl. both passes
+MAX_VIDEOS = int(os.environ.get("MAX_VIDEOS", "60"))
 MODELS = [m for m in os.environ.get("MODELS", "gemini-3.8-flash,gemini-3.7-flash,gemini-3-flash-preview,gemini-2.5-flash").split(",") if m]
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
@@ -51,8 +51,9 @@ def ask(video_id, text):
                 last = f"HTTP {e.code}: {msg}"
                 if e.code == 404:
                     break  # model name not available, try next model
-                if e.code == 429 and "per day" in msg.lower():
-                    raise SystemExit("Daily free limit reached - stopping for tonight. " + msg)
+                low = msg.lower().replace(" ", "")
+                if e.code == 429 and ("perday" in low or "daily" in low or "8hours" in low):
+                    raise SystemExit("Daily free limit reached - stopping until tomorrow. " + msg)
                 time.sleep(30 * (attempt + 1))
             except Exception as e:  # network hiccup
                 last = repr(e)
@@ -66,7 +67,7 @@ def main():
     videos = json.load(open("videos.json"))
     state = json.load(open("state.json")) if os.path.exists("state.json") else {"done": {}, "failed": {}}
     os.makedirs("briefs", exist_ok=True)
-    used, count = 0.0, 0
+    used, count, fails_in_row = 0.0, 0, 0
     for v in videos:
         if v["id"] in state["done"]:
             continue
@@ -80,7 +81,11 @@ def main():
         except RuntimeError as e:
             print("  failed:", e, flush=True)
             state["failed"][v["id"]] = str(e)[:300]
-            used += cost
+            json.dump(state, open("state.json", "w"), indent=1)
+            fails_in_row += 1
+            if fails_in_row >= 2:
+                print("Two failures in a row - probably today's free limit. Stopping.")
+                break
             continue
         name = f"briefs/{v['order']:03d}-{v['id']}.md"
         url = f"https://www.youtube.com/watch?v={v['id']}"
@@ -92,6 +97,7 @@ def main():
         state["failed"].pop(v["id"], None)
         used += cost
         count += 1
+        fails_in_row = 0
         json.dump(state, open("state.json", "w"), indent=1)
     json.dump(state, open("state.json", "w"), indent=1)
     left = sum(1 for v in videos if v["id"] not in state["done"])
