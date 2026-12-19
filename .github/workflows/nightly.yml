@@ -1,8 +1,12 @@
 name: Nightly Tokyo videos
 
+concurrency:
+  group: robot
+  cancel-in-progress: false
+
 on:
   schedule:
-    - cron: "7 6 * * *"   # about 1 AM Toronto time
+    - cron: "7 9,15,21 * * *"   # 4 AM, 10 AM, 4 PM Toronto; stops itself at the daily free limit
   workflow_dispatch: {}
 
 permissions:
