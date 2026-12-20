@@ -75,11 +75,87 @@
   "Akv4rGqORrI": {
    "file": "briefs/020-Akv4rGqORrI.md",
    "date": "2026-12-20"
+  },
+  "JttZZ3RVcUM": {
+   "file": "briefs/019-JttZZ3RVcUM.md",
+   "date": "2026-12-20"
+  },
+  "P9FLjVGdBo8": {
+   "file": "briefs/021-P9FLjVGdBo8.md",
+   "date": "2026-12-20"
+  },
+  "As85SCxrwKU": {
+   "file": "briefs/022-As85SCxrwKU.md",
+   "date": "2026-12-20"
+  },
+  "2fMSLieVloI": {
+   "file": "briefs/023-2fMSLieVloI.md",
+   "date": "2026-12-20"
+  },
+  "lJn1X3HEA2A": {
+   "file": "briefs/024-lJn1X3HEA2A.md",
+   "date": "2026-12-20"
+  },
+  "Gq1gbXJ-x4Q": {
+   "file": "briefs/025-Gq1gbXJ-x4Q.md",
+   "date": "2026-12-20"
+  },
+  "y12jGS0nLHQ": {
+   "file": "briefs/026-y12jGS0nLHQ.md",
+   "date": "2026-12-20"
+  },
+  "owkdPKkOpzo": {
+   "file": "briefs/027-owkdPKkOpzo.md",
+   "date": "2026-12-20"
+  },
+  "oi9WlqrgXpE": {
+   "file": "briefs/028-oi9WlqrgXpE.md",
+   "date": "2026-12-20"
+  },
+  "KYKZQT773lQ": {
+   "file": "briefs/029-KYKZQT773lQ.md",
+   "date": "2026-12-20"
+  },
+  "16qNveTGGxE": {
+   "file": "briefs/030-16qNveTGGxE.md",
+   "date": "2026-12-20"
+  },
+  "tbnWn6lnbf4": {
+   "file": "briefs/031-tbnWn6lnbf4.md",
+   "date": "2026-12-20"
+  },
+  "L2Fep7QRT0k": {
+   "file": "briefs/032-L2Fep7QRT0k.md",
+   "date": "2026-12-20"
+  },
+  "7_CfS-5sZvQ": {
+   "file": "briefs/033-7_CfS-5sZvQ.md",
+   "date": "2026-12-20"
+  },
+  "8W0M1D-P6ow": {
+   "file": "briefs/034-8W0M1D-P6ow.md",
+   "date": "2026-12-20"
+  },
+  "G1U7D_G8Bp0": {
+   "file": "briefs/035-G1U7D_G8Bp0.md",
+   "date": "2026-12-20"
+  },
+  "old3XQmqe8Q": {
+   "file": "briefs/036-old3XQmqe8Q.md",
+   "date": "2026-12-20"
+  },
+  "MZF-jmCc0n4": {
+   "file": "briefs/037-MZF-jmCc0n4.md",
+   "date": "2026-12-20"
+  },
+  "M5UbpKGaGQo": {
+   "file": "briefs/038-M5UbpKGaGQo.md",
+   "date": "2026-12-20"
+  },
+  "5N1rkrwnYZ4": {
+   "file": "briefs/039-5N1rkrwnYZ4.md",
+   "date": "2026-12-20"
   }
  },
- "failed": {
-  "JttZZ3RVcUM": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.googl",
-  "P9FLjVGdBo8": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.googl",
-  "As85SCxrwKU": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.googl"
- }
+ "failed": {}
 }
