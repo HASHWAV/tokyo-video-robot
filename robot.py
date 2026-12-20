@@ -10,7 +10,7 @@ import json, os, sys, time, datetime, urllib.request, urllib.error
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 NIGHT_BUDGET_MIN = float(os.environ.get("NIGHT_BUDGET_MIN", "460"))  # video minutes incl. both passes
 MAX_VIDEOS = int(os.environ.get("MAX_VIDEOS", "60"))
-MODELS = [m for m in os.environ.get("MODELS", "gemini-3.8-flash,gemini-3.7-flash,gemini-3-flash-preview,gemini-2.5-flash").split(",") if m]
+MODELS = [m for m in os.environ.get("MODELS", "gemini-3.8-flash,gemini-3.7-flash,gemini-3-flash-preview,gemini-3.5-flash-lite").split(",") if m]
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
 PASS1 = open("prompt.md", encoding="utf-8").read()
@@ -33,7 +33,7 @@ def ask(video_id, text):
         {"fileData": {"fileUri": f"https://www.youtube.com/watch?v={video_id}", "mimeType": "video/*"}},
         {"text": text}]}],
         "generationConfig": {"temperature": 0.2, "maxOutputTokens": 16384}}
-    last = None
+    errors = []
     for model in MODELS:
         for attempt in range(3):
             req = urllib.request.Request(URL.format(m=model), data=json.dumps(body).encode(),
@@ -45,10 +45,10 @@ def ask(video_id, text):
                 out = "".join(p.get("text", "") for p in parts).strip()
                 if out:
                     return out, model
-                last = "empty answer"
+                errors.append(f"{model}: empty answer")
             except urllib.error.HTTPError as e:
                 msg = e.read().decode(errors="ignore")[:400]
-                last = f"HTTP {e.code}: {msg}"
+                errors.append(f"{model}: HTTP {e.code}: {msg[:200]}")
                 if e.code == 404:
                     break  # model name not available, try next model
                 low = msg.lower().replace(" ", "")
@@ -56,9 +56,9 @@ def ask(video_id, text):
                     raise SystemExit("Daily free limit reached - stopping until tomorrow. " + msg)
                 time.sleep(30 * (attempt + 1))
             except Exception as e:  # network hiccup
-                last = repr(e)
+                errors.append(f"{model}: {e!r}"[:200])
                 time.sleep(20)
-    raise RuntimeError(last)
+    raise RuntimeError(" | ".join(errors[-6:]))
 
 
 def main():
