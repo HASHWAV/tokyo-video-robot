@@ -5,7 +5,7 @@ twice (pass 1 = full brief, pass 2 = check the brief against the video and fix
 it), and saves the result to briefs/. Progress is kept in state.json.
 Only needs the GEMINI_API_KEY secret. Uses the free tier (8 h of YouTube/day).
 """
-import json, os, sys, time, datetime, urllib.request, urllib.error
+import json, os, sys, time, datetime, subprocess, urllib.request, urllib.error
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 NIGHT_BUDGET_MIN = float(os.environ.get("NIGHT_BUDGET_MIN", "460"))  # video minutes incl. both passes
@@ -61,6 +61,20 @@ def ask(video_id, text):
     raise RuntimeError(" | ".join(errors[-6:]))
 
 
+def save(msg):
+    """Commit and push after every video so nothing is lost if the run stops."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    run = lambda *a: subprocess.run(list(a), capture_output=True, text=True)
+    run("git", "add", "-A", "briefs", "state.json")
+    if run("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    run("git", "commit", "-m", msg)
+    run("git", "pull", "--rebase", "-q")
+    r = run("git", "push", "-q")
+    print("  saved" if r.returncode == 0 else "  save failed: " + r.stderr[:200], flush=True)
+
+
 def main():
     if not KEY:
         sys.exit("Missing GEMINI_API_KEY secret.")
@@ -98,6 +112,7 @@ def main():
         used += cost
         count += 1
         fails_in_row = 0
+        save(f"Brief #{v['order']} {v['id']}")
         json.dump(state, open("state.json", "w"), indent=1)
     json.dump(state, open("state.json", "w"), indent=1)
     left = sum(1 for v in videos if v["id"] not in state["done"])
