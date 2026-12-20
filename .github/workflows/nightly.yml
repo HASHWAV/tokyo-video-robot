@@ -15,12 +15,16 @@ permissions:
 jobs:
   analyze:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Git identity
+        run: |
+          git config user.name "tokyo-robot"
+          git config user.email "robot@users.noreply.github.com"
       - name: Watch tonight's videos
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
