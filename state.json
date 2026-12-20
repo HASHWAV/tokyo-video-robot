@@ -39,7 +39,47 @@
   "lnETnBYTaCQ": {
    "file": "briefs/010-lnETnBYTaCQ.md",
    "date": "2026-12-19"
+  },
+  "j-Uiw6ojxnI": {
+   "file": "briefs/011-j-Uiw6ojxnI.md",
+   "date": "2026-12-19"
+  },
+  "E0ejkvEYi3k": {
+   "file": "briefs/012-E0ejkvEYi3k.md",
+   "date": "2026-12-19"
+  },
+  "TyX_ZtOMRKQ": {
+   "file": "briefs/013-TyX_ZtOMRKQ.md",
+   "date": "2026-12-19"
+  },
+  "m0hVBMjPY9M": {
+   "file": "briefs/014-m0hVBMjPY9M.md",
+   "date": "2026-12-19"
+  },
+  "nnUSJJLs8XY": {
+   "file": "briefs/015-nnUSJJLs8XY.md",
+   "date": "2026-12-19"
+  },
+  "vJOPJ0mSInU": {
+   "file": "briefs/016-vJOPJ0mSInU.md",
+   "date": "2026-12-19"
+  },
+  "4d-gZq7REV8": {
+   "file": "briefs/017-4d-gZq7REV8.md",
+   "date": "2026-12-19"
+  },
+  "RkZwGns-rbM": {
+   "file": "briefs/018-RkZwGns-rbM.md",
+   "date": "2026-12-19"
+  },
+  "Akv4rGqORrI": {
+   "file": "briefs/020-Akv4rGqORrI.md",
+   "date": "2026-12-20"
   }
  },
- "failed": {}
+ "failed": {
+  "JttZZ3RVcUM": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.googl",
+  "P9FLjVGdBo8": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.googl",
+  "As85SCxrwKU": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.googl"
+ }
 }
