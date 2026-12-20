@@ -112,8 +112,8 @@ def main():
         used += cost
         count += 1
         fails_in_row = 0
-        save(f"Brief #{v['order']} {v['id']}")
         json.dump(state, open("state.json", "w"), indent=1)
+        save(f"Brief #{v['order']} {v['id']}")
     json.dump(state, open("state.json", "w"), indent=1)
     left = sum(1 for v in videos if v["id"] not in state["done"])
     print(f"Tonight: {count} videos, ~{used:.0f} video-minutes. Left: {left}.")
