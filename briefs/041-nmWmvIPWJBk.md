@@ -1,201 +1,215 @@
 # US30 Setup You Can't Ignore
 
 https://www.youtube.com/watch?v=nmWmvIPWJBk  
-Group: US30 2024-25 | Length: 9.4 min | Models: gemini-3.7-flash / gemini-3.8-flash | Analyzed: 2026-12-20
+Group: US30 2024-25 | Length: 9.4 min | Models: gemini-3.8-flash / gemini-3.8-flash | Analyzed: 2026-12-20
 
 ## Check
 
-### 1. Missed
-- **04:57 (1H Chart):** Missed that she recolored the yellow imbalance zone (46,800–46,870) to red to designate it as an active supply/selling area.
-- **07:24–07:26:** Missed that she switched back from the 5-minute chart to the 1-hour chart to map higher-timeframe demand targets.
-- **07:33–07:42 (Trading Rule/Routine):** Missed her explicit rule/plan to update and re-analyze the charts by Tuesday once the initial selling leg develops, rather than anticipating too many days in advance.
-- **08:03–08:06 (1H Chart):** Missed the second lower green demand zone rectangle drawn in deep discount around **46,180 – 46,260** beneath the lower imbalance.
-- **09:05–09:16:** Missed the specific broker she names and recommends for zero lag/slippage at the 9:30 AM open: **GatesFX**.
+### 1. What the brief MISSED
+* **00:30 – Preparation Rule:** She states the rule: *"As you know, success means showing up prepared."*
+* **03:50–04:08 – Core Trading Rule (One Step at a Time / Don't Overcomplicate):** She emphasizes: *"One thing at a time, guys. Try not to overcomplicate the trading process. It's good to know the bigger picture and then... break it down into what your very next move is going to be, and what the move could be afterwards so that you're not trying to sell for too long or... buy too early."*
+* **05:30 – Chart Maintenance Rule:** She states: *"Cleaning up your chart means that you may have to delete certain areas of interest and kind of... turn them into two areas."*
+* **06:26 – Sunday Opening Gap Observation:** Notes price opened Sunday with a gap down/imbalance, expecting price to fill the gap.
+* **07:34 – Mid-Week Plan / Re-evaluating by Tuesday:** Mentions that by Tuesday she plans to update/redo her charts to locate refined buy demand zones once the initial sell plays out.
+* **08:06–08:15 – Concept: Order Blocks (OBs) vs. Imbalances:** Explicitly mentions Order Blocks: *"Sometimes price is satisfied with imbalance as well and not the OBs, and sometimes price creates demand right above particular areas."*
+* **08:45 – Account Type Displayed:** The TradeLocker mobile screen clearly shows **"Demo"** at the very top header, with an account balance and equity of `$33,401.52`.
 
-### 2. Wrong
-- **07:47–07:54 (Chart Timeframe):** The brief states that the green discount demand rectangle (46,450–46,550) was drawn on the "15M Chart." **Correction:** She switched back to the **1-Hour (1H) chart** at 07:24; both green demand rectangles were drawn on the 1H chart.
+---
+
+### 2. What the brief got WRONG
+* **00:50 – Quote Transcription Error (Section 3):** 
+  * *Brief stated:* *"price is more attracted to taking out the previous day's high with the previous day's low"*
+  * *Correction:* She says: *"price is more attracted to taking out the previous day's high **or** the previous day's low."*
 
 ---
 
 ## Corrected brief
 
 ### 1. SUMMARY
-In this video, Tokyo the Trader conducts a top-down weekly preparation analysis on US30 ahead of the trading week. Her primary higher-timeframe bias remains bullish because structure continues making higher highs and higher lows. However, because price closed the week extended into a Fibonacci "Premium" zone (>0.50), she plans a two-phase sequence: an initial short-term sell down into the "Discount" zone (<0.50) to target early buyers and fill imbalances/gaps, followed by looking for long (buy) entries once discount liquidity is swept. Her approach emphasizes patience, mapping clear supply/demand and imbalance zones, letting price come to alerts rather than chasing candles, and using a reliable broker (GatesFX) to prevent slippage during high-volatility session opens.
+In this video, Tokyo the Trader conducts a Sunday evening top-down analysis of US30 to prepare for the upcoming trading week following a week without NFP data due to a U.S. government shutdown. She moves methodically through the Daily, 4-Hour, 1-Hour, 15-Minute, and 5-Minute charts to establish the macro trend, locate swing highs and lows, define premium vs. discount using Fibonacci equilibrium, and highlight key imbalances and liquidity pools. Her central strategy is a "sell-to-buy" sequence: avoid chasing price in premium, wait for price to pull back into supply to take a short down into discount (targeting the stops of Friday New York open buyers), and then re-evaluate for macro trend continuation buys around demand.
 
 ---
 
 ### 2. TRADES SHOWN
-There are **no live executions taken during the video**. She maps a prospective multi-step setup for the upcoming week and presents her closed weekly performance record on TradeLocker:
+**No live or replay trade was executed on chart during this video.** This was an advance chart breakdown and setup projection.
 
-#### Planned Setup (Hypothetical / Forecast):
-- **Date/Time Planned:** Sunday evening analysis ahead of the upcoming week; targeting New York open sessions.
-- **Instrument & Timeframes:** US30; analyzed across Daily, 4H, 1H, 15M, and 5M.
-- **Phase 1: Short (Sell)**
-  - **Sell Zone (Supply/Imbalance):** 15M/1H refined supply at **46,885.0 – 46,950.0** (with an extreme wick supply at **47,000.0 – 47,067.7**).
-  - **Sell Alert Level:** Alert placed at **46,921.1**.
-  - **Sell Invalidation:** Above the swing high at **47,067.7** (exact numeric stop order not entered).
-  - **Sell Target:** Sweeping the "Friday NY open buyers" liquidity line at **46,573.0** and filling the weekend opening gap.
-- **Phase 2: Long (Buy)**
-  - **Buy Zones (Discount Demand):**
-    - Zone 1: Upper discount demand/imbalance at **46,430.0 – 46,530.0** (beneath Friday buyers).
-    - Zone 2: Lower discount demand/imbalance at **46,180.0 – 46,260.0**.
-  - **Buy Trigger:** Wait until Tuesday/mid-week to reassess price action and confirm bullish reversals after liquidity grabs.
-- **Stop Distance & R:R:** Not numerically defined in an active order ticket.
+* **Account History Shown (TradeLocker app on mobile at 08:45):**
+  * **Account Type:** Demo (displayed in top header; Balance: `$33,401.52`, Equity: `$33,401.52`)
+  * **Instrument:** US30
+  * **Closed Positions Displayed:** Multiple winning positions for the month totaling `+$8,970.00`
+  * **Individual P/L Visible:** `+$435.00` (Sell), `+$1,437.50` (Buy), `+$862.50` (Buy), `+$1,150.00` (Buy), `+$862.50` (Buy), `+$1,437.50` (Buy)
+  * **Entry/Exit Prices:** Not legible on screen
+  * **Outcome:** All green/winning positions shown.
 
-#### Closed Performance Record Displayed on Phone (at 08:45–08:47):
-- **Platform:** TradeLocker on mobile.
-- **Total Closed Positions P&L Shown:** **+$54,270.00** (all closed positions in profit).
-- **Instrument:** US30.
-- **Sample Winning Trades Visible:** +$10,800.00, +$9,450.00, +$4,650.00, +$3,900.00, +$3,900.00, +$3,450.00, +$3,150.00 (individual entry/exit prices partially obscured on mobile screen).
+* **Projected Trade Setup Mapped on Chart (06:05–06:40):**
+  * **Instrument:** US30
+  * **Timeframe:** 15m / 5m execution projection
+  * **Type:** Sell (counter-trend retracement into discount)
+  * **Level/POI:** Lower 15m supply/imbalance zone (`46,910.0 – 46,960.0`) or upper zone (`47,000.0 – 47,057.7`); TradingView alert placed at `46,921.1`
+  * **Pre-condition:** Price pushing up from current levels into the supply zone and confirming on lower timeframes
+  * **Entry Price:** Projected within `46,910.0 – 46,960.0` (untriggered)
+  * **Stop Loss:** Drawn above swing high (`47,057.7`; exact price not set)
+  * **Target Price:** Friday NY open buyers' liquidity level (`46,573.0`)
+  * **Stop Distance & R:R:** Not explicitly calculated on screen
 
 ---
 
 ### 3. RULES SHE STATES
-- **Top-Down Analysis Routine:** Always start on higher timeframes (Daily -> 4H -> 1H -> 15M -> 5M) before trading begins (00:30–01:05). *"Success means showing up prepared."*
-- **Previous Day High/Low Reference:** Mark previous day high and low to gauge directional draw; if newly opened candles lack clarity, drop to intraday timeframes (00:45–01:00).
-- **Fibonacci Premium vs. Discount (50% Equilibrium Rule):**
-  - Measure from swing low to swing high of the current impulse leg.
-  - Price above 0.5 is **Premium** (look to sell); price below 0.5 is **Discount** (look to buy) (01:30–01:50).
-  - Stay macro-bullish while higher lows hold, but only buy when price pulls back into discount (01:42–01:55).
-- **Targeting Session Liquidity:** Early session buyers (such as "Friday NY open buyers" at 46,573.0) place stops below their entries; these serve as high-probability liquidity targets for market makers to sweep (03:10–03:20, 06:15–06:25).
-- **Let Price Come to You:** Set price alerts at designated supply/demand areas and wait for confirmation rather than chasing market momentum (04:48–04:55).
-- **One Move at a Time / Mid-Week Chart Reset:** Focus exclusively on the immediate setup first; re-evaluate and update chart markups around Tuesday rather than overcomplicating multi-day forecasts (03:50–04:05, 07:33–07:42).
-- **Weekend Opening Gap Fill:** Gaps created at the Sunday open tend to act as magnets for price to retrace and fill (06:25–06:30).
-- **Broker Execution Quality:** Execution at the 9:30 AM New York open requires minimal latency and zero slippage (avoiding 10-point fill discrepancies); recommends GatesFX (08:53–09:16).
+* **Preparation Principle:** *"As you know, success means showing up prepared."* (00:30)
+* **Top-down Routine:** Start on high timeframes to establish market direction and structure before dropping down to execution charts. (00:33)
+* **Marking Daily Highs and Lows:** *"I'm marking my previous day's high and low because I want to determine if... price is more attracted to taking out the previous day's high or the previous day's low."* (00:45)
+* **Bullish Structure Definition:** Higher highs and higher lows on the 4H chart dictate a bullish bias *"until we start to break through those swing lows."* (01:35–01:47)
+* **Premium vs. Discount Rule:** Divide the active swing range with a 50% equilibrium level. Never buy in premium; wait for price to retrace into discount. (01:31–01:58)
+* **Sell to Buy Strategy:** When the higher timeframe is bullish but price is extended into premium, the first opportunity of the week can be a short down into discount before looking for continuation buys. (01:59–02:12)
+* **Targeting Prior Session Buyers:** *"Friday NY open buyers... this is important because these early buyers may be targeted."* (03:06–03:19)
+* **One Step at a Time / Don't Overcomplicate:** Focus on the immediate next setup rather than projecting too far ahead, avoiding staying in sells too long or entering buys too early. (03:50–04:08)
+* **Patience / Do Not Chase Price:** *"What I like to do is I like to mark areas of interest in the charts and I like to wait for price to come to me. You have a better chance at winning than... to chase price around."* (04:48–05:00)
+* **Chart Maintenance:** Refine and clean up markup as lower timeframes reveal sub-structures. (05:30)
+* **Sunday Gap Rule:** Sunday market open gaps act as an immediate magnet to be filled. (06:26)
+* **Mid-Week Re-evaluation:** Update charts by Tuesday once the opening sequence completes to map new demand zones. (07:34)
+* **Broker Execution Quality:** Emphasizes using a broker that executes without slippage (not 10 points higher) or latency during high-volume spikes like the 9:30 AM NY Open. (08:50–09:05)
 
 ---
 
 ### 4. VISUAL DETAILS
-- **Platforms:** TradingView (web charting) and TradeLocker (mobile account tracking).
-- **Candlestick Colors:** Green (bullish), Red (bearish).
-- **Indicators:** None used (pure smart money concepts / price action).
-- **Chart Markings & Drawings:**
-  - **01:18–01:28 (4H Chart):** Red ellipses circling the major swing high (**47,067.7**) and major swing low (**46,058.2**).
-  - **01:34 (4H Chart):** Fibonacci retracement from 46,058.2 (0.0) to 47,067.7 (1.0) with the 0.5 equilibrium line at **46,557.9**.
-  - **01:52–02:24 (4H Chart):** Two-tone rectangular overlay: red box over the premium zone (>0.5) and green box over the discount zone (<0.5).
-  - **02:30–02:44 (4H Chart):** Two yellow rectangular fair value gap/imbalance zones drawn: upper at **46,715 – 46,750** and lower at **46,200 – 46,260**.
-  - **03:05–03:12 (1H Chart):** Black dashed horizontal ray at **46,573.0** labeled *"Friday ny open buyers"*.
-  - **04:41–04:58 (1H Chart):** Imbalance zone mapped at **46,800 – 46,870**, subsequently recolored red as supply.
-  - **05:40–05:54 (15M Chart):** Two refined red supply zones: extreme top wick at **47,000 – 47,067** and lower supply at **46,885 – 46,950**.
-  - **06:00–06:12 (15M Chart):** Black zigzag path arrow projecting a rally into the 46,885–46,950 supply, followed by a steep sell-off down to 46,573.0.
-  - **06:33 (15M Chart):** Price alert created at **46,921.1**.
-  - **07:24–08:06 (1H Chart):** Two green demand rectangles mapped in discount:
-    - Upper green zone at **46,430 – 46,530** (below Friday buyers).
-    - Lower green zone at **46,180 – 46,260** (aligning with lower 4H imbalance).
+* **Platform:** TradingView (charting) and TradeLocker (execution app on phone).
+* **Indicators:** None (clean price action / ICT-style smart money concepts).
+* **Candle Colors:** Green (bullish), Red (bearish).
+* **Key Markings & Levels by Timeframe:**
+  * **Daily Chart (00:30):** Observes fresh weekly open candle and daily high/low context.
+  * **4-Hour Chart (01:05):**
+    * Red circle at Swing High: `47,057.7` (Oct 3).
+    * Red circle at Swing Low: `46,058.2` (Oct 1).
+    * Fibonacci Retracement from `46,058.2` to `47,057.7` marking 0.5 equilibrium at `46,557.9`.
+    * Shaded ranges: Red box (Premium above 0.5), Green box (Discount below 0.5).
+    * Yellow horizontal boxes marking imbalances at ~`46,710.0 – 46,750.0` and ~`46,210.0 – 46,250.0`.
+  * **1-Hour Chart (02:55):**
+    * Circled high at `47,057.7`.
+    * Black horizontal ray at `46,573.0` labeled *"Friday ny open buyers"*.
+    * Yellow rectangular imbalance blocks adjusted and later shaded red for entry POIs.
+  * **15-Minute Chart (05:15):**
+    * Upper red supply box: `47,000.0 – 47,057.7`.
+    * Lower red supply box: `46,910.0 – 46,960.0`.
+    * Circled structure-breaking bearish candle.
+    * TradingView alert set at `46,921.1`.
+    * Projected zigzag path drawn showing push into supply followed by decline toward `46,573.0`.
+  * **5-Minute Chart (07:05):**
+    * Green demand zone boxes mapped in discount below `46,573.0`: upper demand zone around `46,400.0 – 46,470.0` and lower demand zone around `46,050.0 – 46,150.0`.
 
 ---
 
-### 5. ANYTHING NEW (BEYOND BASIC BREAK-AND-RETEST)
-- **Equilibrium-Based Directional Switching:** Using the 50% Fibonacci level strictly to determine whether to take counter-trend sells (in Premium) or pro-trend buys (in Discount).
-- **Targeting Specific Session Buyers:** Identifying structural stop clusters by session origin (*"Friday NY open buyers"*) and using them as primary profit objectives.
-- **Sell-to-Buy SMC Methodology:** Intentionally shorting an overall bullish asset to capture liquidity down to unmitigated fair value gaps before initiating primary trend buys.
-- **Iterative Weekly Chart Maintenance:** Establishing a structured routine of planning one leg on Sunday and scheduling a formal chart update on Tuesday to adjust to newly printed price action.
+### 5. ANYTHING NEW (Concepts Beyond Basic Break-and-Retest)
+* **Fibonacci Equilibrium (Premium vs. Discount):** Using a 50% retracement level to strictly segment price into expensive and discount zones to prevent buying at highs.
+* **Order Blocks (OBs) vs. Imbalances:** Distinguishing price reactions between Fair Value Gaps (imbalances) and Order Blocks (OBs), noting that price often turns off imbalances without fully touching the OB.
+* **Session-Specific Liquidity Pools:** Targeting specific participant orders (e.g., Friday NY open buyers at `46,573.0`) rather than generic support lines.
+* **Sunday Opening Gap Dynamics:** Factoring in weekend gap fills into the immediate directional bias.
+* **Sell-to-Buy Phasing:** Intentionally taking a short counter-trend trade to ride price into deep discount before taking higher-timeframe trend continuation buys.
 
 ---
 
 ### 6. TIMESTAMPS
-- **00:05** – Discussion of the US government shutdown delaying NFP and impacting market volatility.
-- **00:30** – Daily chart: Importance of top-down analysis and checking Previous Day High/Low.
-- **01:05** – 4-Hour chart: Identifying major swing high (47,067.7) and swing low (46,058.2).
-- **01:30** – Applying Fibonacci retracement to mark Premium (>0.5) vs. Discount (<0.5).
-- **02:30** – Marking 4H imbalances/fair value gaps at 46,715–46,750 and 46,200–46,260.
-- **02:55** – 1-Hour chart: Marking the "Friday NY open buyers" liquidity level at 46,573.0.
-- **04:41** – Mapping 1H supply zone at 46,800–46,870 and coloring it red.
-- **05:15** – 15-Minute chart: Refining supply into two distinct zones (46,885–46,950 and 47,000–47,067).
-- **06:00** – Drawing projected path tool: rally into supply, sell-off through Friday buyers.
-- **06:33** – Setting TradingView price alert at 46,921.1.
-- **07:05** – 5-Minute chart: Reviewing minor internal structure.
-- **07:24** – Returning to 1-Hour chart; setting rule to update charts by Tuesday.
-- **07:47** – Drawing discount demand zones on 1H chart at 46,430–46,530 and 46,180–46,260.
-- **08:35** – Showing TradeLocker mobile account (+$54,270 profit) and discussing GatesFX broker execution at the 9:30 AM NY Open.
+* **00:00** – Intro and impact of US government shutdown on NFP.
+* **00:30** – Daily chart: beginning weekly top-down analysis.
+* **01:05** – 4-Hour chart: mapping swing high (`47,057.7`), swing low (`46,058.2`), and 0.5 equilibrium (`46,557.9`).
+* **02:28** – Identifying 4H imbalances.
+* **02:55** – 1-Hour chart: marking Friday NY open buyers at `46,573.0`.
+* **03:50** – Rule: one step at a time, avoiding overcomplication.
+* **05:15** – 15-Minute chart: refining supply zones and setting an alert at `46,921.1`.
+* **06:05** – Mapping projected sell trade path toward Friday open liquidity.
+* **07:05** – 5-Minute chart: identifying discount demand zones for mid-week buy setups.
+* **08:33** – Showing closed winning trades on TradeLocker app and discussing broker execution standards.
 
 ---
 
 <details><summary>First-pass brief</summary>
 
-Here is the analysis and coaching brief based on the video:
+Here is a factual, detailed breakdown of the video:
 
 ---
 
 ### 1. SUMMARY
-In this video, Tokyo the Trader conducts a top-down weekly preparation analysis on US30 ahead of the trading week. Her primary market bias remains bullish on higher timeframes, but because price is currently extended into a Fibonacci "Premium" zone, she prepares for a multi-phase move: an initial short-term sell down into the "Discount" zone, followed by looking for long (buy) setups once liquidity is swept. The core lesson is to map out higher-timeframe context, wait for price to reach designated areas of interest (supply/demand and imbalances) rather than chasing the market, and trade the market's immediate phase toward liquidity before joining the broader trend.
+In this video, Tokyo the Trader conducts a Sunday evening top-down analysis of US30 to prepare for the upcoming trading week following a week without NFP data due to a U.S. government shutdown. She examines the Daily, 4-Hour, 1-Hour, 15-Minute, and 5-Minute charts to determine overall market structure, identify premium vs. discount pricing, and mark key imbalance zones. Her primary lesson is to avoid chasing price by letting the market come to predetermined points of interest—specifically planning to look for a short-term sell from premium down into discount (targeting previous session buyers' liquidity) before seeking higher-timeframe continuation buys.
 
 ---
 
 ### 2. TRADES SHOWN
-There are **no live executions taken during the video**. Instead, she maps out a prospective swing/day-trade setup for the upcoming week and shows a past performance record on her phone:
+**No live or replay trade was executed on chart during this video.** This was a pre-market weekly analysis and setup mapping session.
 
-#### Planned Setup (Hypothetical / Forecast):
-- **Date/Time planned:** Sunday evening analysis for the upcoming week; specifically targeting the New York open sessions.
-- **Instrument & Timeframe:** US30; planned on the 1-hour and 15-minute charts.
-- **Direction:** Sell (short) first, then Buy (long).
-- **Levels:**
-  - **Sell Zone (Supply/Imbalance):** Primary zone at **46,885.0 – 46,950.0** (with an extreme zone at **47,020.0 – 47,067.7**).
-  - **Sell Invalidation/Stop:** Above swing high **47,067.7** (not explicitly entered as a numerical order).
-  - **Sell Target / Buy Target:** "Friday NY open buyers" liquidity level at **46,573.0** down into 4H imbalance at **46,450.0 – 46,550.0**.
-- **Setup Conditions:** Wait for price to push up into the premium imbalance/supply zone on the 15m/5m, confirm a reversal/break of structure, then sell down to sweep Friday's buyers. Once in discount, look for buying opportunities.
-- **Stop Distance & R:R:** Not numerically defined in an active order window.
+* **Past Results Shown (Account Overview on TradeLocker app at 08:45):**
+  * **Instrument:** US30
+  * **Timeframe:** Not shown on mobile summary
+  * **Direction:** Multiple US30 positions shown
+  * **Level/Prices:** Individual entry/exit/SL prices are cut off/not clearly legible on the mobile display
+  * **Total Closed P/L Displayed:** `+$8,970.00` (individual wins shown including `+$1,437.50`, `+$1,150.00`, `+$862.50`)
+  * **Outcome:** All green/winning positions shown for the period.
 
-#### Closed Trades Displayed on Phone (at 08:45–08:47):
-- **Platform:** TradeLocker on mobile.
-- **Total Closed Positions P&L shown:** **+$54,270.00**.
-- **Instrument:** US30 (multiple buy and sell positions, all in green, including individual gains such as +$10,800.00, +$9,450.00, +$4,650.00, +$3,900.00). Exact entry/exit prices on the phone screen are blurred/partially cut off.
+* **Projected Trade Setup Mapped on Chart (06:05–06:40):**
+  * **Instrument:** US30
+  * **Timeframe:** 15m / 5m execution projection
+  * **Type:** Sell (anticipatory pullback into discount)
+  * **Level/POI:** 15-minute imbalance/supply zone (`46,920.0 – 47,020.0`); alert set at `46,921.1`
+  * **Pre-condition:** Price pushing up into the premium supply zone and showing confirmation on lower timeframes
+  * **Entry Price:** Not triggered (projected within `46,920 – 46,960`)
+  * **Stop Loss:** Above recent swing high (`47,057.7`, visually drawn above the supply block; exact number not set)
+  * **Target Price:** Friday NY open buyers' liquidity level (`46,573.0`)
+  * **Stop Distance & R:R:** Not explicitly calculated on screen
 
 ---
 
 ### 3. RULES SHE STATES
-- **Top-Down Analysis Routine:** Always start on higher timeframes (Daily -> 4H -> 1H -> 15M -> 5M) before the trading week begins (00:30–01:05). *"Success means showing up prepared."*
-- **Previous Day High/Low:** Mark previous day’s high and low to see which side price is drawn to taking out (00:45).
-- **Premium vs. Discount (Fibonacci 50% Rule):** 
-  - Measure the swing low to swing high of the current impulse.
-  - Price above 50% (0.5 level) is **Premium** (look to sell); price below 50% is **Discount** (look to buy) (01:30–01:50).
-  - *"I am still bullish on US30 until we start to break through those swing lows... price is currently in a premium, and what I'm expecting is that we get into a discounted area so that we can continue to buy"* (01:42–01:55).
-- **Targeting Liquidity / Stop Losses:** Early buyers from the prior New York open (Friday at 46,573.0) represent target liquidity (stop orders) that the market will likely sweep (03:10–03:20, 06:15–06:25).
-- **Patience & Letting Price Come to You:** Do not chase market movements; place price alerts at points of interest and wait for confirmations (04:48–04:55). *"You have a better chance at winning than to chase price around... and kind of get lost in where it wants to go."*
-- **One Setup at a Time:** Focus on the immediate next move rather than anticipating 4 steps ahead (03:50–04:05).
-- **Opening Gap Rule:** Weekend gaps tend to fill; expect price to trade back down into the gap (06:25–06:30).
-- **Broker Execution at 9:30 AM Open:** Slippage and order fill latency at the 9:30 AM ET market open must be zero/minimal, without getting filled 10 points away (08:53–09:05).
+* **Top-down routine:** *"Before a really good trading week, I like to do a top-down analysis... just to make sure you guys have the best advantage this week."* (00:33)
+* **Marking Daily Highs and Lows:** *"I'm marking my previous day's high and low because I want to determine if... price is more attracted to taking out the previous day's high with the previous day's low."* (00:45)
+* **Bullish Structure Definition:** Price continues to form higher highs and higher lows on the 4H chart; remains bullish *"until we start to break through those swing lows."* (01:35–01:47)
+* **Premium vs. Discount Trading:** If price is in premium (above the 50% equilibrium of the recent impulse leg), look for retracements into discount before taking buys. (01:31–01:58)
+* **Sell to Buy Strategy:** When the higher timeframe is bullish but price is in premium, the first trade opportunity of the week can be a short down into discount: *"My first opportunity of the week may be a selling opportunity... and then I'd want to see if we can continue to buy up."* (01:59–02:12)
+* **Targeting Prior Session Buyers:** *"Friday NY open buyers... this is important because these early buyers may be targeted."* (03:06–03:19)
+* **Patient Execution / Do Not Chase:** *"What I like to do is I like to mark areas of interest in the charts and I like to wait for price to come to me. You have a better chance at winning than... to chase price around."* (04:48–05:00)
+* **Execution & Slippage:** Emphasizes having a broker with tight execution at the 9:30 AM NY Open without lag or getting filled 10 points higher. (08:50–09:05)
 
 ---
 
 ### 4. VISUAL DETAILS
-- **Platform:** TradingView (desktop interface), TradeLocker (mobile at end).
-- **Candlestick Colors:** Green (bullish), Red (bearish).
-- **Indicators:** None used (pure price action / smart money concepts).
-- **Chart Markings & Annotations:**
-  - **01:18–01:28 (4H Chart):** Red ellipse around swing high at **47,067.7** and swing low at **46,058.2**.
-  - **01:34 (4H Chart):** Fibonacci retracement drawn from 46,058.2 (0.0) to 47,067.7 (1.0) with equilibrium (0.5) at **46,557.9**.
-  - **01:52–02:24 (4H Chart):** Rectangle overlay colored red (top half / premium) and green (bottom half / discount).
-  - **02:30–02:44 (4H Chart):** Yellow rectangular zones marking 4-hour Fair Value Gaps / Imbalances at **46,715 – 46,750** and lower around **46,200 – 46,300**.
-  - **03:05–03:12 (1H Chart):** Black dashed horizontal ray drawn at **46,573.0** labeled *"Friday ny open buyers"*.
-  - **04:10–04:40 (1H Chart):** Additional yellow imbalance zone drawn around **46,800 – 46,880**.
-  - **05:40–05:54 (15M Chart):** Two red supply zones refined at top: upper zone (**47,000 – 47,067**) and lower zone (**46,885 – 46,950**).
-  - **06:00–06:12 (15M Chart):** Black zigzag path tool drawn showing expected price path: rally into the lower red supply zone, followed by a decline down to sweep **46,573.0**.
-  - **06:33 (15M Chart):** Alert set on TradingView at **46,921.1**.
-  - **07:47–07:54 (15M Chart):** Green rectangle drawn in discount below Friday buyers around **46,450 – 46,550** as a primary target / long reversal zone.
+* **Platform:** TradingView (charting) and TradeLocker (execution app on phone).
+* **Indicators:** None on the chart (pure price action / ICT-style smart money charting).
+* **Candle Colors:** Green (bullish), Red (bearish).
+* **Key Markings & Levels by Timeframe:**
+  * **Daily Chart (00:30):** Identifies the fresh weekly open candle and recent daily range.
+  * **4-Hour Chart (01:05):**
+    * Red circle at Swing High: `47,057.7` (Oct 3 high).
+    * Red circle at Swing Low: `46,058.2` (Oct 1 low).
+    * Fib Retracement tool drawn from `46,058.2` to `47,057.7` marking the 0.5 equilibrium at `46,557.9`.
+    * Shaded zones: Red box representing Premium (above 0.5), Green box representing Discount (below 0.5).
+    * Yellow horizontal boxes marking Fair Value Gaps / imbalances (one at ~`46,710 – 46,750`, another at ~`46,200 – 46,250`).
+  * **1-Hour Chart (02:55):**
+    * Black horizontal ray drawn at `46,573.0` labeled *"Friday ny open buyers"*.
+    * Yellow rectangular zone highlighting the 1-hour imbalance above the market.
+  * **15-Minute Chart (05:15):**
+    * Chart cleaned up: two red rectangular supply/imbalance zones drawn near the high (upper zone around `47,000–47,057`, lower zone around `46,910–46,960`).
+    * TradingView alert bell placed at `46,921.1`.
+    * Projected zigzag path drawn showing expected rise into supply, then selloff down toward `46,573.0`.
+  * **5-Minute Chart (07:05):**
+    * Multiple potential demand zones marked in green below `46,573.0` (around `46,400–46,450` and `46,060–46,150`) for future buy entries later in the week.
 
 ---
 
-### 5. ANYTHING NEW (BEYOND BASIC BREAK-AND-RETEST)
-- **Fibonacci Premium vs. Discount Zones:** Dividing the impulse leg from swing low to swing high at the 50% equilibrium mark to dictate trade direction (sell in premium, buy in discount).
-- **Fair Value Gaps / Imbalances:** Identifying single-direction displacement candles with unfilled wick gaps and using them as areas of interest/magnets for price to rebalance.
-- **Liquidity Targets (Session Buyers):** Rather than just trading a static support level, she explicitly identifies where session-open participants placed their stops (*"Friday NY open buyers"*) and trades toward that level to capture liquidity.
-- **Sell-to-Buy Strategy:** Trading a counter-trend or internal retracement move (short) specifically to ride price into a higher-timeframe discount demand zone where high-probability longs can be initiated.
-- **Market Opening Gap Fill:** Factoring in the weekend opening gap on Sunday evening as an attraction point for price to retrace.
+### 5. ANYTHING NEW (Concepts Beyond Basic Break-and-Retest)
+* **Fibonacci Equilibrium (Premium vs. Discount):** Using a 50% retracement level to divide price into expensive (premium) and cheap (discount) zones. She avoids buying in premium.
+* **Imbalance / Fair Value Gaps (FVGs):** Yellow/red highlighted areas where large impulse candles left unfilled price inefficiencies that act as magnets or turning points.
+* **Session Liquidity Targets (Friday NY Open Buyers):** Rather than just trading a static support/resistance line, she identifies where stop-losses of previous session breakout buyers are sitting (`46,573.0`) and targets them as exit liquidity.
+* **Sunday Market Open Gap:** Notes that the market opened Sunday with an opening gap, expecting price to return down to fill the gap.
+* **Sell-to-Buy Phasing:** Taking a counter-trend short to capture the internal pullback to a discount demand zone before rejoining the macro bullish trend.
 
 ---
 
 ### 6. TIMESTAMPS
-- **00:05** – Discussion of the US government shutdown causing no NFP report release for the week.
-- **00:30** – Daily chart: Importance of marking Previous Day High/Low to establish directional draw.
-- **01:05** – 4-Hour chart: Identifying major swing high (47,067.7) and swing low (46,058.2).
-- **01:30** – Applying Fibonacci retracement to define Premium (>0.50) vs. Discount (<0.50).
-- **02:30** – Identifying 4H imbalance zones (unfilled liquidity/inefficiency).
-- **02:55** – 1-Hour chart: Marking the "Friday NY open buyers" level at 46,573.0 as target sell liquidity.
-- **05:15** – 15-Minute chart: Refining supply zones into two distinct levels (46,885–46,950 and 47,000–47,067).
-- **06:00** – Mapping out the projected trade path (rally to supply -> sell-off down to 46,573.0 -> look for buys in discount).
-- **06:33** – Setting a TradingView alert at 46,921.1.
-- **07:05** – 5-Minute chart view of immediate structure.
-- **08:35** – Review of TradeLocker account performance ($54K+ green week) and advice on broker execution speed at the 9:30 AM NY Open.
+* **00:00** – Intro and mention of no NFP due to government shutdown.
+* **00:30** – Daily chart: beginning top-down analysis on US30.
+* **01:05** – 4-Hour chart: mapping swing high (`47,057.7`), swing low (`46,058.2`), and 50% equilibrium (`46,557.9`).
+* **02:28** – Identifying 4H imbalances and liquidity voids.
+* **02:55** – 1-Hour chart: marking the "Friday ny open buyers" level at `46,573.0`.
+* **05:15** – 15-Minute chart: refining entry supply zones and placing an alert at `46,921.1`.
+* **06:05** – Drawing the projected short trade path targeting Friday open liquidity.
+* **07:05** – 5-Minute chart: outlining the prospective demand areas for later buy setups in discount.
+* **08:33** – Showing closed winning trade history on the TradeLocker app and discussing broker execution quality at the NY Open.
 
 </details>
