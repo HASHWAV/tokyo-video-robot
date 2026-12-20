@@ -163,73 +163,7 @@
   "nmWmvIPWJBk": {
    "file": "briefs/041-nmWmvIPWJBk.md",
    "date": "2026-12-20"
-  },
-  "wO32_jfAO38": {
-   "file": "briefs/042-wO32_jfAO38.md",
-   "date": "2026-12-20"
-  },
-  "-fqqfogBb2A": {
-   "file": "briefs/043--fqqfogBb2A.md",
-   "date": "2026-12-20"
-  },
-  "wTV_cOu8I9g": {
-   "file": "briefs/044-wTV_cOu8I9g.md",
-   "date": "2026-12-20"
-  },
-  "yGnqzxjshWk": {
-   "file": "briefs/045-yGnqzxjshWk.md",
-   "date": "2026-12-20"
-  },
-  "ch_lG0EnWyw": {
-   "file": "briefs/046-ch_lG0EnWyw.md",
-   "date": "2026-12-20"
-  },
-  "kbgS_-AqXY0": {
-   "file": "briefs/047-kbgS_-AqXY0.md",
-   "date": "2026-12-20"
-  },
-  "pJurQ-HtH4U": {
-   "file": "briefs/048-pJurQ-HtH4U.md",
-   "date": "2026-12-20"
-  },
-  "SaitfDm4Fdc": {
-   "file": "briefs/049-SaitfDm4Fdc.md",
-   "date": "2026-12-20"
-  },
-  "KgF0WUBLuG0": {
-   "file": "briefs/050-KgF0WUBLuG0.md",
-   "date": "2026-12-20"
-  },
-  "4yjxmbJvk-k": {
-   "file": "briefs/051-4yjxmbJvk-k.md",
-   "date": "2026-12-20"
-  },
-  "sLTl_dOOJxs": {
-   "file": "briefs/052-sLTl_dOOJxs.md",
-   "date": "2026-12-20"
-  },
-  "wqhgfDiJD-Y": {
-   "file": "briefs/053-wqhgfDiJD-Y.md",
-   "date": "2026-12-20"
-  },
-  "_BIx2jrKpb0": {
-   "file": "briefs/054-_BIx2jrKpb0.md",
-   "date": "2026-12-20"
-  },
-  "XfZdpvImCLE": {
-   "file": "briefs/056-XfZdpvImCLE.md",
-   "date": "2026-12-20"
-  },
-  "4xcuV9j1mxo": {
-   "file": "briefs/057-4xcuV9j1mxo.md",
-   "date": "2026-12-20"
-  },
-  "ecSp4zPq2-E": {
-   "file": "briefs/058-ecSp4zPq2-E.md",
-   "date": "2026-12-20"
   }
  },
- "failed": {
-  "Ngst6HmNoEU": "gemini-3-flash-preview: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan"
- }
+ "failed": {}
 }
