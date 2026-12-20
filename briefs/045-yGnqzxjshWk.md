@@ -1,139 +1,240 @@
 # How I Made $10K in Minutes - US30 During CPI
 
 https://www.youtube.com/watch?v=yGnqzxjshWk  
-Group: US30 2024-25 | Length: 10.3 min | Models: gemini-3-flash-preview / gemini-3-flash-preview | Analyzed: 2026-12-20
+Group: US30 2024-25 | Length: 10.3 min | Models: gemini-3.8-flash / gemini-3-flash-preview | Analyzed: 2026-12-20
 
 ## Check
 
-**1. MISSED**
-* **00:12** - Mentions she captures this volatility 8-10 times every single month.
-* **01:01** - Identifies a "bullish OB" (Order Block) that Sunday's open tapped into.
-* **01:30** - Phone screen shows the lot size for the trade was 3.0.
-* **03:31** - Identifies a "key level" at 44,540.0 on the chart.
-* **05:41** - States a specific entry rule: "Sometimes price doesn't go back to the OB... 50% or 90% of the imbalance is good enough."
-* **06:54** - Uses the measure tool to show the "realistic" manipulation move was 56.84 points, compared to an "unrealistic" 384.81 point move (**07:04**).
-* **09:54** - Adds a requirement for the reversal buy: price must "sweep some lows" before the break of structure and retest.
+### 1. MISSED
+* **01:48**: Drawing of a red rectangle to mark an area of imbalance on the 4-hour chart.
+* **01:58**: Drawing of a white dashed line to identify buy-side liquidity on the 4-hour chart.
+* **02:25**: Drawing of a yellow rectangle to mark an internal unmitigated area on the 4-hour chart.
+* **03:33**: Drawing of a red rectangle to identify the most recent supply zone on the 1-hour chart.
+* **04:08**: Drawing of a red rectangle to mark the next area of interest on the 1-hour chart.
+* **05:31**: Drawing of a green rectangle to mark the order block located above the imbalance on the 1-hour chart.
+* **08:35**: Inclusion of a screenshot showing the trade idea as it was shared with her team.
 
-**2. WRONG**
-* **Section 5** - The brief claims she describes "AMD (Accumulation, Manipulation, Distribution)." While she describes the concepts, she never uses the acronym "AMD" or the terms "Accumulation" or "Distribution." She refers to them as "sideways movement" and "manipulation."
-* **Section 6 (07:41)** - The switch to the 5m chart actually occurs at **07:38**.
+### 2. WRONG
+* **01:31**: The brief states the result was **+$10,680.00**. **Correct version:** While +$10,680.00 was shown as floating profit in the "Orders" tab, the "Portfolio" tab at **01:32** shows the trade was closed for a profit of **+$10,500.00**.
+* **01:31**: The brief lists the exit price as **44,340.00 / 44,335.00**. **Correct version:** The phone screen at **01:32** clearly shows the exit price was exactly **44335.0**.
+
+---
 
 ## Corrected brief
-This brief is for an AI coach assisting a beginner trader who uses a break-and-retest strategy on US30.
 
 ### 1. SUMMARY
-The video demonstrates a high-volatility "news trade" on US30 during a CPI (Consumer Price Index) release, resulting in a $10,680 profit in under three minutes. The trader, who performs this setup 8-10 times a month, uses top-down analysis to identify supply/demand zones and "unmitigated" areas of imbalance. The core lesson is identifying "manipulation"—a quick move to sweep liquidity above a recent high—to enter a sell position just before a major news-driven price drop.
+The video breaks down how the trader analyzed US30 ahead of the February 12, 2025, CPI news release to secure a quick short trade of $10,500. She uses multi-timeframe analysis (4H, 1H, and 5M) to identify higher-timeframe imbalances, key liquidity pools (specifically Sunday's untouched low), and a recent pre-market high. Her primary lesson is anticipating news manipulation: identifying which side liquidity will be swept first, calculating whether an entry level is realistically reachable in points, and entering immediately once a recent high is swept rather than chasing unrealistic higher-timeframe zones.
+
+---
 
 ### 2. TRADES SHOWN
 
-**Trade 1: The News Sell**
-* **Date/Time:** Feb 12, 2025, 8:30 AM ET (CPI Release).
-* **Instrument/Timeframe:** US30, entry shown on phone (1m/5m context).
-* **Type:** Sell (3.0 lots).
-* **Level:** Supply zone/Liquidity sweep of a recent high.
-* **Pre-entry:** Price moved sideways, then pushed up to sweep the "buy-side liquidity" (the high from earlier in the morning) to induce buyers before reversing.
-* **Entry Price:** 44,665.8.
-* **Stop Loss:** Not shown on phone; chart implies placement above the manipulated high.
-* **Take Profit:** Target was the "Sunday low" at 44,133.7.
-* **Result:** Win (+$10,680.00).
+#### **Trade 1: US30 News Sell (Executed Live)**
+* **Date & Time:** Wednesday, February 12, 2025, at 08:30 AM ET (CPI release).
+* **Instrument & Timeframe:** US30 (Dow Jones); analysis conducted across 4H, 1H, and 5M. Execution shown on 5M.
+* **Direction:** Sell (Short).
+* **Level Traded:** London / early New York internal high & order block at **~44,685.00**.
+* **Pre-Entry Price Action:** 
+  * Lower highs formed during the overnight/London session.
+  * A clear internal high formed around 44,685.
+  * At 08:30 AM, price spiked upwards (a quick wick/sweep) above that high into supply to grab liquidity.
+* **Entry Price:** **44,685.00** *(visible on phone ticket at 01:31)*.
+* **Stop Loss Price:** **Not shown** on chart or phone screen.
+* **Take Profit / Exit Price:** **44335.0** *(visible on phone ticket at 01:32)*; overall target on chart was the imbalance down to Sunday's low (~44,133.00 - 44,150.00).
+* **Stop Distance & Risk:Reward:** **Not shown**.
+* **Result:** Win. Closed for **+$10,500.00** (position size: 3.0 lots; 350 points captured in under 3 minutes).
 
-**Trade 2: The Post-News Reversal (Planned/Replay)**
-* **Timeframe:** 5m.
-* **Type:** Buy.
-* **Level:** Sunday low (44,133.7).
-* **Pre-entry:** After the massive drop, price hit the Sunday low demand zone. She waited for a sweep of the lows, followed by a "break of structure and a retest" on the 5m chart.
-* **Result:** Win (Price rallied back toward the 44,400 area).
+---
+
+#### **Trade 2: Post-CPI Reversal Buy (Setup Explained / Shared with Team)**
+* **Date & Time:** Wednesday, February 12, 2025, between ~09:35 AM and 10:00 AM ET.
+* **Instrument & Timeframe:** US30, 5-minute timeframe.
+* **Direction:** Buy (Long).
+* **Level Traded:** Sunday open low / bottom demand area at **~44,133.00 - 44,150.00**.
+* **Pre-Entry Price Action:** Massive CPI drop tapped Sunday's low, swept local lows, produced a 5-minute break of structure to the upside, and formed a retest candle before moving upward.
+* **Entry, Stop Loss, Take Profit:** **Not shown** (concept setup only; no trade ticket displayed).
+* **Stop Distance & Risk:Reward:** **Not shown**.
+* **Result:** Concept setup only; chart showed price bouncing ~200+ points from the retest.
+
+---
 
 ### 3. RULES SHE STATES
-* **Marking the Chart:** "I love to turn nothing into something" (00:18)—start with a blank chart and identify supply/demand zones.
-* **Timeframes:** Uses the 4H for major zones, 1H for refinement, and 5m for entries. "As you go down on the timeframes, more candles, more information" (03:06).
-* **Suspicious Levels:** "When price leaves behind a random low or random high, I find it to be really suspicious" (02:52). These act as magnets.
-* **Liquidity:** "We want to target where people have bought or sold" (04:28).
-* **Entry Condition:** "I still need a liquidity sweep... before I enter the trade" (04:52). She won't sell until the recent high is "taken out."
-* **Imbalance Entry:** If price doesn't return all the way to the Order Block (OB), filling 50% or 90% of the imbalance is sufficient for an entry (05:41).
-* **Realistic Expectations:** Don't expect price to move 300+ points to hit a zone before a news event; a 50-60 point "manipulation" move is more realistic for US30 (07:25).
-* **Post-News Entry:** Wait for a sweep of the lows, then a "break of structure and a retest" (09:47) before taking a reversal trade.
 
-### 4. VISUAL DETAILS
-* **Zones:** Red rectangles for Supply (top), Green rectangles for Demand (bottom).
-* **Liquidity:** Uses horizontal dotted lines to mark "Buy-side liquidity" (02:00).
-* **Imbalance:** Yellow/Orange rectangles used to mark areas of imbalance (01:54).
-* **Trendlines:** Draws a descending trendline on the 1H/5m to show lower highs leading into the news (04:02).
-* **Key Levels:** Identifies a specific key level at 44,540.0 (03:31).
+* **Suspicious Lows/Highs as Targets:**
+  > *"When price leaves behind a random low or random high, I find it to be really suspicious."* [02:51]
+  * Sunday's quick rejection low acted as an open liquidity target.
+* **Liquidity Sweep Prerequisite:**
+  > *"I still need a liquidity sweep, a high to get swept out before I enter the trade."* [04:52]
+  > *"If the manipulation is up, I will want price to come and take out this high, and I would immediately enter."* [06:10]
+* **Targeting Orders, Not Random Price Points:**
+  > *"We want to target where people have bought or sold, depending on the direction."* [04:29]
+* **Evaluating Point Feasibility on News Spikes:**
+  * Do not expect market makers to push 300–400 points into a higher-timeframe zone before a drop when a local high is only 50–60 points away:
+  > *"We want price to go up 300 points before it comes down 500 points, and that's very unrealistic... 50, 60 points is not bad at all."* [06:43, 07:25]
+* **Post-News Entry Requirement:**
+  * Do not jump into news aftermath without confirmation:
+  > *"There is now a buy opportunity if you are patient and you wait for a break of structure and a retest."* [09:43]
 
-### 5. ANYTHING NEW
-* **Liquidity Sweeps:** Instead of just trading a level, she waits for price to "break" the level slightly to trap other traders (the "manipulation") before entering in the opposite direction.
-* **Manipulation Logic:** She describes price moving sideways, pushing up to trap buyers (manipulation), and then crashing.
-* **Unmitigated Areas:** She specifically looks for zones where price has not returned to since the initial move.
-* **Sunday Open/Low:** She places high importance on the Sunday opening price and the low established on Sunday as major institutional targets.
+---
 
-### 6. TIMESTAMPS
-* **00:15** - Starts 4H top-down analysis.
-* **01:30** - Phone screen showing $10k profit, 3.0 lot size, and entry price.
-* **03:05** - Switches to 1H to refine supply/demand zones.
-* **04:52** - Explains the "Liquidity Sweep" requirement for entry.
-* **07:38** - Switches to 5m chart to show the "Lower Highs" trend.
-* **09:29** - The CPI news "drop" occurs on the chart.
-* **09:47** - Explains the post-news Buy setup using a sweep, break, and retest.
+### 4. VISUAL DETAILS (CHART MARKUP)
+
+* **Platform & Style:** TradingView in dark theme. Regular candlestick view (green = bullish, red = bearish). No technical indicators (no EMAs, RSI, or VWAP).
+* **4-Hour Chart [00:35 - 02:50]:**
+  * Top red box: 4H Supply zone (~44,900 – 45,050).
+  * Bottom green box: 4H Demand zone (~43,650 – 43,870).
+  * Mid green box: Bullish 4H Order Block (~44,120 – 44,280).
+  * Secondary red zone: Unmitigated supply (~44,800 – 44,900).
+  * Red rectangle at 01:48: Imbalance area.
+  * White dashed line at 01:58: Buy-side liquidity.
+  * Yellow rectangle at 02:25: Internal unmitigated area.
+* **1-Hour Chart [03:00 - 07:35]:**
+  * Red rectangle at 03:33: Most recent supply zone.
+  * White descending trendline connecting lower highs into pre-market.
+  * Red rectangle at 04:08: Next area of interest.
+  * White horizontal dashed line at **~44,685** marking the local high targeted for a sweep.
+  * Green rectangle at 05:31: Order block above the imbalance.
+  * Ruler tool measuring distance: ~56 points to internal high vs. ~384 points to the upper 4H supply block.
+* **5-Minute Chart [07:38 - 10:12]:**
+  * White downward-pointing arrow placed above the ~44,685 sweep level.
+  * Screenshot at 08:35: Trade idea shared with her team.
+  * The 08:30 AM CPI candle: a small upper wick taking out the 44,685 dashed line, followed by an immediate ~500-point red candle down to ~44,133.
+
+---
+
+### 5. CONCEPTS / SETUPS BEYOND BASIC BREAK-AND-RETEST
+
+1. **Liquidity Sweep Entry (No Retest Entry for the News Spike):**
+   * Instead of waiting for a break and retest to short, she enters **immediately on the sweep** of the high, treating the upward push as pure news manipulation (AMD / Judus swing).
+2. **Measuring Point Viability:**
+   * Checking the exact point distance to potential zones to determine whether a news spike can realistically reach them or if it will reverse at closer internal liquidity.
+3. **Targeting Untapped Session Extremes:**
+   * Recognizing that an aggressively rejected "random" low from Sunday open remains unfinished business / sell-side liquidity.
+4. **Post-Expansion Break-and-Retest:**
+   * After the violent news move completes at the macro liquidity target, she switches back to standard **break of structure (BOS) + retest** for reversal trades.
+
+---
+
+### 6. KEY TIMESTAMPS
+
+* **00:01 – 00:15:** Intro; shows phone screen with +$10,400+ profit.
+* **00:35 – 01:25:** 4H chart analysis: drawing supply, demand, and identifying the bullish order block.
+* **01:30 – 01:34:** Phone screenshot of execution details (Sell 3.0 lots @ 44,685).
+* **02:45 – 02:55:** Identifies Sunday's low as "suspicious" liquidity that will attract price.
+* **03:00 – 03:55:** Drop to 1H chart; locates internal pre-market supply.
+* **04:00 – 04:45:** Draws descending trendline showing lower highs prior to CPI.
+* **04:52 – 05:10:** Highlights the specific high to be swept before entering short.
+* **06:50 – 07:15:** Measures points (56 pts vs 384 pts) to determine why the lower high will be the turning point.
+* **07:40 – 08:30:** 5M chart breakdown leading into CPI.
+* **09:20 – 09:40:** 08:30 CPI candle triggers: sweeps high and collapses straight to Sunday's low.
+* **09:42 – 10:05:** Explains the secondary buy setup using Break of Structure + Retest.
 
 ---
 
 <details><summary>First-pass brief</summary>
 
-This brief is for an AI coach assisting a beginner trader who uses a break-and-retest strategy on US30.
+Here is a factual coaching brief based on the video:
+
+---
 
 ### 1. SUMMARY
-The video demonstrates a high-volatility "news trade" on US30 during a CPI (Consumer Price Index) release, resulting in a $10,680 profit in under three minutes. The trader uses top-down analysis to identify supply/demand zones and "unmitigated" areas of imbalance. The core lesson is identifying "manipulation"—a quick move to sweep liquidity above a recent high—to enter a sell position just before a major news-driven price drop.
+The video breaks down how the trader analyzed US30 ahead of the February 12, 2025, CPI news release to secure a quick short trade of over $10,000. She uses multi-timeframe analysis (4H, 1H, and 5M) to identify higher-timeframe imbalances, key liquidity pools (specifically Sunday's untouched low), and a recent pre-market high. Her primary lesson is anticipating news manipulation: identifying which side liquidity will be swept first, calculating whether an entry level is realistically reachable in points, and entering immediately once a recent high is swept rather than chasing unrealistic higher-timeframe zones.
+
+---
 
 ### 2. TRADES SHOWN
 
-**Trade 1: The News Sell**
-*   **Date/Time:** Feb 12, 2025, 8:30 AM ET (CPI Release).
-*   **Instrument/Timeframe:** US30, entry shown on phone (1m/5m context).
-*   **Type:** Sell (3.0 lots).
-*   **Level:** Supply zone/Liquidity sweep of a recent high (approx. 44,680).
-*   **Pre-entry:** Price moved sideways, then pushed up to sweep the "buy-side liquidity" (the high from earlier in the morning) to induce buyers before reversing.
-*   **Entry Price:** 44,665.8.
-*   **Stop Loss:** Not explicitly shown on the phone, but she references the recent high.
-*   **Take Profit:** Target was the "Sunday low" at 44,133.7.
-*   **Result:** Win (+$10,680).
+#### **Trade 1: US30 News Sell (Executed Live)**
+* **Date & Time:** Wednesday, February 12, 2025, at 08:30 AM ET (CPI release).
+* **Instrument & Timeframe:** US30 (Dow Jones); analysis conducted across 4H, 1H, and 5M. Execution shown on 5M.
+* **Direction:** Sell (Short).
+* **Level Traded:** London / early New York internal high & order block at **~44,685.00**.
+* **Pre-Entry Price Action:** 
+  * Lower highs formed during the overnight/London session.
+  * A clear internal high formed around 44,685.
+  * At 08:30 AM, price spiked upwards (a quick wick/sweep) above that high into supply to grab liquidity.
+* **Entry Price:** **44,685.00** *(visible on phone ticket at 01:31)*.
+* **Stop Loss Price:** **Not shown** on chart or phone screen.
+* **Take Profit / Exit Price:** **44,340.00 / 44,335.00** *(visible on phone ticket at 01:31)*; overall target on chart was the imbalance down to Sunday's low (~44,133.00 - 44,150.00).
+* **Stop Distance & Risk:Reward:** **Not shown**.
+* **Result:** Win. Closed for **+$10,680.00** (position size: 3.0 lots; approximately 345–350 points captured in under 3 minutes).
 
-**Trade 2: The Post-News Reversal (Planned/Replay)**
-*   **Timeframe:** 5m.
-*   **Type:** Buy.
-*   **Level:** Sunday low (44,133.7).
-*   **Pre-entry:** After the massive drop, price hit the Sunday low demand zone. She waited for a "break of structure and a retest" on the 5m chart.
-*   **Result:** Win (Price rallied back toward the 44,400 area).
+---
+
+#### **Trade 2: Post-CPI Reversal Buy (Setup Explained / Shared with Team)**
+* **Date & Time:** Wednesday, February 12, 2025, between ~09:35 AM and 10:00 AM ET.
+* **Instrument & Timeframe:** US30, 5-minute timeframe.
+* **Direction:** Buy (Long).
+* **Level Traded:** Sunday open low / bottom demand area at **~44,133.00 - 44,150.00**.
+* **Pre-Entry Price Action:** Massive CPI drop tapped Sunday's low, swept local lows, produced a 5-minute break of structure to the upside, and formed a retest candle before moving upward.
+* **Entry, Stop Loss, Take Profit:** **Not shown** (concept setup only; no trade ticket displayed).
+* **Stop Distance & Risk:Reward:** **Not shown**.
+* **Result:** Concept setup only; chart showed price bouncing ~200+ points from the retest.
+
+---
 
 ### 3. RULES SHE STATES
-*   **Marking the Chart:** "I love to turn nothing into something" (00:18)—start with a blank chart and identify supply/demand zones.
-*   **Timeframes:** Uses the 4H for major zones, 1H for refinement, and 5m for entries. "As you go down on the timeframes, more candles, more information" (03:06).
-*   **Suspicious Levels:** "When price leaves behind a random low or random high, I find it to be really suspicious" (02:52). These act as magnets.
-*   **Liquidity:** "We want to target where people have bought or sold" (04:28).
-*   **Entry Condition:** "I still need a liquidity sweep... before I enter the trade" (04:52). She won't sell until the recent high is "taken out."
-*   **Realistic Expectations:** Don't expect price to move 300 points to hit a zone before a news event; a 50-60 point "manipulation" move is more realistic (07:25).
-*   **Post-News Entry:** "Wait for break of structure and a retest" (09:47) before taking a reversal trade after a big move.
 
-### 4. VISUAL DETAILS
-*   **Zones:** Red rectangles for Supply (top), Green rectangles for Demand (bottom).
-*   **Liquidity:** Uses horizontal dotted lines to mark "Buy-side liquidity" (02:00).
-*   **Imbalance:** Yellow/Orange rectangles used to mark "FVG" or imbalance areas (01:54).
-*   **Trendlines:** Draws a descending trendline on the 1H/5m to show lower highs leading into the news (04:02).
-*   **Indicators:** No standard indicators (RSI/MACD) are visible; the chart is purely price action and volume.
+* **Suspicious Lows/Highs as Targets:**
+  > *"When price leaves behind a random low or random high, I find it to be really suspicious."* [02:51]
+  * Sunday's quick rejection low acted as an open liquidity target.
+* **Liquidity Sweep Prerequisite:**
+  > *"I still need a liquidity sweep, a high to get swept out before I enter the trade."* [04:52]
+  > *"If the manipulation is up, I will want price to come and take out this high, and I would immediately enter."* [06:10]
+* **Targeting Orders, Not Random Price Points:**
+  > *"We want to target where people have bought or sold, depending on the direction."* [04:29]
+* **Evaluating Point Feasibility on News Spikes:**
+  * Do not expect market makers to push 300–400 points into a higher-timeframe zone before a drop when a local high is only 50–60 points away:
+  > *"We want price to go up 300 points before it comes down 500 points, and that's very unrealistic... 50, 60 points is not bad at all."* [06:43, 07:25]
+* **Post-News Entry Requirement:**
+  * Do not jump into news aftermath without confirmation:
+  > *"There is now a buy opportunity if you are patient and you wait for a break of structure and a retest."* [09:43]
 
-### 5. ANYTHING NEW
-*   **Liquidity Sweeps:** Instead of just trading a level, she waits for price to "break" the level slightly to trap other traders (the "manipulation") before entering in the opposite direction.
-*   **AMD (Accumulation, Manipulation, Distribution):** She describes the price moving sideways (accumulation), pushing up to trap buyers (manipulation), and then crashing (distribution).
-*   **Unmitigated Areas:** She specifically looks for zones where price has not returned to since the initial move.
-*   **Sunday Open/Low:** She places high importance on the Sunday opening price and the low established on Sunday as major institutional targets.
+---
 
-### 6. TIMESTAMPS
-*   **00:15** - Starts 4H top-down analysis.
-*   **01:30** - Phone screen showing $10k profit and entry price.
-*   **03:05** - Switches to 1H to refine supply/demand zones.
-*   **04:52** - Explains the "Liquidity Sweep" requirement for entry.
-*   **07:41** - Switches to 5m chart to show the "Lower Highs" trend.
-*   **09:29** - The CPI news "drop" occurs on the chart.
-*   **09:47** - Explains the post-news Buy setup using Break and Retest.
+### 4. VISUAL DETAILS (CHART MARKUP)
+
+* **Platform & Style:** TradingView in dark theme. Regular candlestick view (green = bullish, red = bearish). No technical indicators (no EMAs, RSI, or VWAP).
+* **4-Hour Chart [00:35 - 02:50]:**
+  * Top red box: 4H Supply zone (~44,900 – 45,050).
+  * Bottom green box: 4H Demand zone (~43,650 – 43,870).
+  * Mid green box: Bullish 4H Order Block (~44,120 – 44,280).
+  * Secondary red zone: Unmitigated supply (~44,800 – 44,900).
+* **1-Hour Chart [03:00 - 07:35]:**
+  * White descending trendline connecting lower highs into pre-market.
+  * White horizontal dashed line at **~44,685** marking the local high targeted for a sweep.
+  * Ruler tool measuring distance: ~56 points to internal high vs. ~384 points to the upper 4H supply block.
+* **5-Minute Chart [07:38 - 10:12]:**
+  * White downward-pointing arrow placed above the ~44,685 sweep level.
+  * The 08:30 AM CPI candle: a small upper wick taking out the 44,685 dashed line, followed by an immediate ~500-point red candle down to ~44,133.
+
+---
+
+### 5. CONCEPTS / SETUPS BEYOND BASIC BREAK-AND-RETEST
+
+1. **Liquidity Sweep Entry (No Retest Entry for the News Spike):**
+   * Instead of waiting for a break and retest to short, she enters **immediately on the sweep** of the high, treating the upward push as pure news manipulation (AMD / Judus swing).
+2. **Measuring Point Viability:**
+   * Checking the exact point distance to potential zones to determine whether a news spike can realistically reach them or if it will reverse at closer internal liquidity.
+3. **Targeting Untapped Session Extremes:**
+   * Recognizing that an aggressively rejected "random" low from Sunday open remains unfinished business / sell-side liquidity.
+4. **Post-Expansion Break-and-Retest:**
+   * After the violent news move completes at the macro liquidity target, she switches back to standard **break of structure (BOS) + retest** for reversal trades.
+
+---
+
+### 6. KEY TIMESTAMPS
+
+* **00:01 – 00:15:** Intro; shows phone screen with +$10,400+ profit.
+* **00:35 – 01:25:** 4H chart analysis: drawing supply, demand, and identifying the bullish order block.
+* **01:30 – 01:34:** Phone screenshot of execution details (Sell 3.0 lots @ 44,685).
+* **02:45 – 02:55:** Identifies Sunday's low as "suspicious" liquidity that will attract price.
+* **03:00 – 03:55:** Drop to 1H chart; locates internal pre-market supply.
+* **04:00 – 04:45:** Draws descending trendline showing lower highs prior to CPI.
+* **04:52 – 05:10:** Highlights the specific high to be swept before entering short.
+* **06:50 – 07:15:** Measures points (56 pts vs 384 pts) to determine why the lower high will be the turning point.
+* **07:40 – 08:30:** 5M chart breakdown leading into CPI.
+* **09:20 – 09:40:** 08:30 CPI candle triggers: sweeps high and collapses straight to Sunday's low.
+* **09:42 – 10:05:** Explains the secondary buy setup using Break of Structure + Retest.
 
 </details>
