@@ -82,8 +82,9 @@ def main():
     state = json.load(open("state.json")) if os.path.exists("state.json") else {"done": {}, "failed": {}}
     os.makedirs("briefs", exist_ok=True)
     used, count, fails_in_row = 0.0, 0, 0
+    have = {f.split("-", 1)[1][:-3] for f in os.listdir("briefs") if f.endswith(".md")}
     for v in videos:
-        if v["id"] in state["done"]:
+        if v["id"] in state["done"] or v["id"] in have:
             continue
         cost = v["minutes"] * 2
         if count and (used + cost > NIGHT_BUDGET_MIN or count >= MAX_VIDEOS):
