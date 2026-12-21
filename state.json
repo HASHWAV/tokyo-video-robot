@@ -195,7 +195,13 @@
   "SaitfDm4Fdc": {
    "file": "briefs/049-SaitfDm4Fdc.md",
    "date": "2026-12-20"
+  },
+  "PpIHfG1VqjA": {
+   "file": "briefs/059-PpIHfG1VqjA.md",
+   "date": "2026-12-21"
   }
  },
- "failed": {}
+ "failed": {
+  "Ngst6HmNoEU": "gemini-3-flash-preview: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3-flash-preview: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PE"
+ }
 }
